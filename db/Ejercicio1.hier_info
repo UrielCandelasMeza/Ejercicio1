@@ -1,0 +1,14 @@
+|Ejercicio1
+SA => PB.IN0
+SA => PB.IN0
+SO => PB.IN0
+SO => PB.IN1
+SO => PB.IN0
+SO => PB.IN1
+BE => PB.IN0
+BE => PB.IN1
+SAN => PB.IN1
+SAN => PB.IN1
+PB << PB.DB_MAX_OUTPUT_PORT_TYPE
+
+
